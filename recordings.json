@@ -1,1 +1,22 @@
-{}
+{
+  "yqf77ys": {
+    "url": "https://github.com/profzaim-lessons/tournoi-live/releases/download/rec-yqf77ys-1797623198767/match-yqf77ys-part1.webm",
+    "parts": [
+      {
+        "url": "https://github.com/profzaim-lessons/tournoi-live/releases/download/rec-yqf77ys-1797623198767/match-yqf77ys-part1.webm",
+        "size": 358835
+      },
+      {
+        "url": "https://github.com/profzaim-lessons/tournoi-live/releases/download/rec-yqf77ys-1797623198767/match-yqf77ys-part2.webm",
+        "size": 415402
+      },
+      {
+        "url": "https://github.com/profzaim-lessons/tournoi-live/releases/download/rec-yqf77ys-1797623198767/match-yqf77ys-part3.webm",
+        "size": 234234
+      }
+    ],
+    "size": 1008471,
+    "dur": 23,
+    "at": "2026-12-18T19:46:45.776Z"
+  }
+}
